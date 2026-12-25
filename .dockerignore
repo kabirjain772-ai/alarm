@@ -1,0 +1,8 @@
+.git
+.vs
+out
+CMakeLists.txt
+CMakePresets.json
+CMakeProject1.cpp
+CMakeProject1.h
+DesktopClock.cpp
